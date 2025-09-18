@@ -1,0 +1,87 @@
+Return-Path: <>
+Delivered-To: wyijsk6m9emg@p3plzcpnl464868.prod.phx3.secureserver.net
+Received: from p3plzcpnl464868.prod.phx3.secureserver.net
+	by p3plzcpnl464868.prod.phx3.secureserver.net with LMTP
+	id gFDAHrNEymgHSTMATg472Q
+	(envelope-from <>)
+	for <wyijsk6m9emg@p3plzcpnl464868.prod.phx3.secureserver.net>; Tue, 16 Sep 2025 22:18:43 -0700
+Return-path: <>
+Envelope-to: wyijsk6m9emg@p3plzcpnl464868.prod.phx3.secureserver.net
+Delivery-date: Tue, 16 Sep 2025 22:18:43 -0700
+Received: from mailnull by p3plzcpnl464868.prod.phx3.secureserver.net with local (Exim 4.98.2)
+	id 1uykZ1-0000000E70U-1lpS
+	for wyijsk6m9emg@p3plzcpnl464868.prod.phx3.secureserver.net;
+	Tue, 16 Sep 2025 22:18:43 -0700
+X-Failed-Recipients: wsimpson@simpsonconcepts.com
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@p3plzcpnl464868.prod.phx3.secureserver.net>
+To: wyijsk6m9emg@p3plzcpnl464868.prod.phx3.secureserver.net
+References: <E1uykZ0-0000000E6yq-0aHN@p3plzcpnl464868.prod.phx3.secureserver.net>
+Content-Type: multipart/report; report-type=delivery-status; boundary=1758086323-eximdsn-672180327
+MIME-Version: 1.0
+Subject: Mail delivery failed: returning message to sender
+Message-Id: <E1uykZ1-0000000E70U-1lpS@p3plzcpnl464868.prod.phx3.secureserver.net>
+Date: Tue, 16 Sep 2025 22:18:43 -0700
+
+--1758086323-eximdsn-672180327
+Content-type: text/plain; charset=us-ascii
+
+This message was created automatically by mail delivery software.
+
+A message that you sent could not be delivered to one or more of its
+recipients. This is a permanent error. The following address(es) failed:
+
+  wsimpson@simpsonconcepts.com
+    host p3nlsmtpcp01-v01.prod.phx3.secureserver.net [132.148.124.48]
+    SMTP error from remote mail server after end of data:
+    552 5.2.0 ykZ1uyrL87cCl :: CPANEL :: Message rejected for spam or virus content ::
+    Please include this entire message when contacting support ::
+    v=2.4 cv=aP+pab9m c=1 sm=1 tr=0 ts=68ca44b3 p=Sa_YRGOKVh_cQZ6608YT:22 a=/uKaZvveTlIXAx4H3R/kRw==:117 a=/uKaZvveTlIXAx4H3R/kRw==:17 a=dVOJFEksjAIA:10 a=yJojWOMRYYMA:10 a=5KLPUuaC_9wA:10 a=x7bEGLp0ZPQA:10 a=g8TUdU_LZmEA:10 a=pGLkceISAAAA:8 a=u2bBHHszK1Y-Jm[truncated]
+
+--1758086323-eximdsn-672180327
+Content-type: message/delivery-status
+
+Reporting-MTA: dns; p3plzcpnl464868.prod.phx3.secureserver.net
+
+Action: failed
+Final-Recipient: rfc822;wsimpson@simpsonconcepts.com
+Status: 5.0.0
+Remote-MTA: dns; p3nlsmtpcp01-v01.prod.phx3.secureserver.net
+Diagnostic-Code: smtp; 552 5.2.0 ykZ1uyrL87cCl :: CPANEL :: Message rejected for spam or virus content :: Please include this entire message when contacting support :: v=2.4 cv=aP+pab9m c=1 sm=1 tr=0 ts=68ca44b3 p=Sa_YRGOKVh_cQZ6608YT:22 a=/uKaZvveTlIXAx4H3R/kRw==:117 a=/uKaZvveTlIXAx4H3R/kRw==:17 a=dVOJFEksjAIA:10 a=yJojWOMRYYMA:10 a=5KLPUuaC_9wA:10 a=x7bEGLp0ZPQA:10 a=g8TUdU_LZmEA:10 a=pGLkceISAAAA:8 a=u2bBHHszK1Y-JmHqkiAA:9 a=8wczZ4MwSNIA:10 a=zgiPjhLxNE0A:10 a=HZz1L7KYnsqcG0TlgpSM:22 a=Eim-pMG33s-VYYjSrBwQ:22 a=EgDy6sOQo090nexKAJiY:22 a=yo6FTSzOfzKqdyR7rV1A:22 a=OJ7ooW50CXPrvETB7eZL:22 :: 100.00
+
+--1758086323-eximdsn-672180327
+Content-type: message/rfc822
+
+Return-path: <wyijsk6m9emg@p3plzcpnl464868.prod.phx3.secureserver.net>
+Received: from wyijsk6m9emg by p3plzcpnl464868.prod.phx3.secureserver.net with local (Exim 4.98.2)
+	(envelope-from <wyijsk6m9emg@p3plzcpnl464868.prod.phx3.secureserver.net>)
+	id 1uykZ0-0000000E6yq-0aHN
+	for wsimpson@simpsonconcepts.com;
+	Tue, 16 Sep 2025 22:18:43 -0700
+To: wsimpson@simpsonconcepts.com
+Subject: =?UTF-8?B?TmV3IGlucXVpcnkg4oCUIFNpbXBzb25Db25jZXB0cw==?=
+From: SimpsonConcepts <no-reply@simpsonconcepts.com>
+Reply-To: Averypsype <34astrick@gmail.com>
+Message-Id: <E1uykZ0-0000000E6yq-0aHN@p3plzcpnl464868.prod.phx3.secureserver.net>
+Date: Tue, 16 Sep 2025 22:18:42 -0700
+X-BRAND: GoDaddy
+X-PRODUCT: cpanel-shz
+X-ENVIRONMENT: prod
+X-SITE-UID: wyijsk6m9emg
+X-SHOPPER-ID: d2b389fd12e3381a3d87670a5ff29c6f1910318b8f73d2a2d4c202862fd6f287
+X-ENTITLEMENT-ID: 506c4d51-a2a6-11eb-8210-3417ebe725e0
+X-ACCOUNT-CREATED-DATE: 1619012083
+
+Name: Averypsype
+Email: 34astrick@gmail.com
+
+You registered in our mining affiliate program on January 19, 2021. 
+You have accumulated $3,758,645 in your account, but for some reason you have not logged into your personal account since October 17, 2023. 
+We closed on August 22, 2025. 
+If you want to withdraw your $3,758,645, then pay the withdrawal fee before September 20, 2025, since now all payments to partners are made manually. 
+You can pay the commission here: bitcoin:bc1qa5r6cuvqde4kx5m4s3a5mh2j8arkpt0ve5lf69?amount=0.02371&message=Payment%20of%20the%20fee%20for%20the%20payment%20of%20%243%2C758%2C645%2C%20due%20September%2020%2C%202025&time=1757758069&exp=604800 
+In other words, send a withdrawal fee of 0.02371 BTC to a bitcoin wallet: bc1qa5r6cuvqde4kx5m4s3a5mh2j8arkpt0ve5lf69 
+After payment, $3,758,645 will be credited to your account. 
+If you do not pay the commission by September 20, 2025, you will no longer be able to receive your $3,758,645
+
+--1758086323-eximdsn-672180327--

@@ -1,0 +1,45 @@
+Return-Path: <noreply@p3plzcpnl464868.prod.phx3.secureserver.net>
+Delivered-To: wyijsk6m9emg@p3plzcpnl464868.prod.phx3.secureserver.net
+Received: from p3plzcpnl464868.prod.phx3.secureserver.net
+	by p3plzcpnl464868.prod.phx3.secureserver.net with LMTP
+	id MM3vMHkypmja2SkATg472Q
+	(envelope-from <noreply@p3plzcpnl464868.prod.phx3.secureserver.net>)
+	for <wyijsk6m9emg@p3plzcpnl464868.prod.phx3.secureserver.net>; Wed, 20 Aug 2025 13:39:21 -0700
+Return-path: <noreply@p3plzcpnl464868.prod.phx3.secureserver.net>
+Envelope-to: wyijsk6m9emg@p3plzcpnl464868.prod.phx3.secureserver.net
+Delivery-date: Wed, 20 Aug 2025 13:39:21 -0700
+Received: from root by p3plzcpnl464868.prod.phx3.secureserver.net with local (Exim 4.98.2)
+	(envelope-from <noreply@p3plzcpnl464868.prod.phx3.secureserver.net>)
+	id 1uopab-0000000BlXo-2tCg
+	for wyijsk6m9emg@p3plzcpnl464868.prod.phx3.secureserver.net;
+	Wed, 20 Aug 2025 13:39:21 -0700
+To: wyijsk6m9emg@p3plzcpnl464868.prod.phx3.secureserver.net
+Subject: [Installatron] My blog updated (plugin update)
+Date: Wed, 20 Aug 2025 13:39:21 -0700
+ From: noreply@p3plzcpnl464868.prod.phx3.secureserver.net
+ Message-ID: <1d9e630f33fb4bd9b0f577b18d3af8ab@p3plzcpnl464868.prod.phx3.secureserver.net>
+ X-Mailer: Installatron Plugin 9.1.62 (408)
+ Return-Path: noreply@p3plzcpnl464868.prod.phx3.secureserver.net
+ MIME-Version: 1.0
+ Content-Type: text/plain; charset=UTF-8
+Message-Id: <E1uopab-0000000BlXo-2tCg@p3plzcpnl464868.prod.phx3.secureserver.net>
+From: noreply@p3plzcpnl464868.prod.phx3.secureserver.net
+X-BRAND: 
+X-PRODUCT: cpanel-shz
+X-ENVIRONMENT: prod
+X-SITE-UID: 
+X-SHOPPER-ID: 
+X-ENTITLEMENT-ID: 
+X-ACCOUNT-CREATED-DATE: 
+
+This is an automated email from Installatron. To change notification settings, login to your web hosting control panel, navigate to the Installatron tool, and select the installed applications you wish to modify.
+
+The plugin update process for My blog located at http://subzero.simpsonconcepts.com has succeeded.
+
+New plugin versions:
+
+- Limit Login Attempts Reloaded 2.26.20
+
+
+End of report. To unsubscribe from all notifications follow this link: https://installatron.com/unsubscribe?id=2fd809dd6e6c476faf0d02f51a9b5bd5%3Awyijsk6m9emg%40p3plzcpnl464868.prod.phx3.secureserver.net
+

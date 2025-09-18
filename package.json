@@ -1,0 +1,16 @@
+{
+    "name": "godaddy_hosting_root",
+    "version": "1.0.0",
+    "description": "Root project for GoDaddy hosting scripts",
+    "scripts": {
+        "copy:simpsonconcepts": "npm --prefix ./co/simpsonconcepts.com run copy && bash ./scripts/copy_simpsonconcepts.sh",
+        "copy:subzero": "bash ./scripts/copy_subzero.sh",
+    "multigit:clone": "bash ./scripts/multigit_clone.sh",
+        "clean": "bash ./scripts/clean.sh",
+        "create:dirs": "bash ./scripts/create_dirs.sh",
+        "init": "npm run clean && npm run create:dirs && npm run multigit:clone",
+        "copy:all": "npm run init && npm run copy:simpsonconcepts && npm run copy:subzero"
+    },
+    "author": "",
+    "license": "MIT"
+}

@@ -1,0 +1,7 @@
+# Hash listing the subrepos this one depends on
+# Structure of each element: ["directory name"]="path to repo"
+# i.e.: REPOS=( ["sub1"]="git@gitolite:sub1" ["sub2"]="git@gitolite:sub2" )
+
+declare -A REPOS
+REPOS["co/simpsonconcepts.com"]="https://github.com/wjs4572/simpsonconcepts"
+REPOS["co/subzero.simpsonconcepts.com"]="https://github.com/wjs4572/subzero"

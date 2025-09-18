@@ -1,0 +1,5 @@
+100.92.39.145 - - [17/Sep/2025:05:43:06 -0700] "GET / HTTP/2.0" 200 5153 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:61.0) Gecko/20100101 Firefox/61.0" 6 **0/6018**
+139.59.60.55 - - [17/Sep/2025:06:56:02 -0700] "GET / HTTP/1.1" 200 5153 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" 9 **0/9416**
+139.59.60.55 - - [17/Sep/2025:06:56:08 -0700] "GET /favicon.ico HTTP/1.1" 404 1699 "https://www.simpsonconcepts.com/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" 7 **0/7560**
+66.249.73.225 - - [17/Sep/2025:11:44:50 -0700] "GET /robots.txt HTTP/1.1" 404 703 "-" "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" 6 **0/6322**
+138.68.42.27 - - [17/Sep/2025:12:21:44 -0700] "GET / HTTP/1.1" 200 5153 "-" "python-requests/2.32.5" 8 **0/8548**
